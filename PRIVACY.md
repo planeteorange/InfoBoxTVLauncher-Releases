@@ -10,6 +10,8 @@ InfoBoxTV Launcher est un écran d'accueil pour Android TV et Google TV. Il ne d
 
 **Météo (désactivée par défaut).** Si vous l'activez, la box envoie au relais météo d'InfoBoxTV (hébergé chez Cloudflare) le nom de ville que vous tapez, ou les coordonnées de la ville choisie. Avec « Détecter ma ville », le relais utilise l'adresse IP de la box pour trouver la ville. Le relais transmet la demande à WeatherAPI.com et ne garde aucun journal ni base de données ; l'adresse IP n'est conservée qu'environ une minute pour limiter le nombre d'appels. Désactiver la météo efface la ville et le dernier bulletin de la box.
 
+**Vidéo InfoBoxTV (activée par défaut).** Avec le thème NEON GALAXY, l'accueil demande à YouTube, environ une fois par heure quand il est utilisé, la dernière vidéo publique de la chaîne InfoBoxTV et son image (youtube.com et i.ytimg.com). Aucun compte, identifiant ni information sur vous n'est ajouté à cette demande ; comme pour tout site, YouTube (Google) voit l'adresse IP de la box. La vidéo n'est lue que si vous appuyez sur « Regarder », dans l'application YouTube. Pour arrêter ces demandes, désactivez « Vidéos InfoBoxTV sur l'accueil » dans les réglages d'InfoBoxTV.
+
 **Test réseau (TV Health).** Seulement quand vous appuyez sur « Tester », la box contacte google.com, connectivitycheck.gstatic.com, cloudflare.com et one.one.one.one, sans aucun identifiant.
 
 **Service d'accessibilité « InfoBoxTV : touche Accueil ».** InfoBoxTV utilise l'API AccessibilityService d'Android pour une seule chose : ouvrir InfoBoxTV avec la touche Accueil. Le service n'est actif que si vous l'autorisez dans Android, après un écran d'accord. Il reçoit les touches de la télécommande pour repérer la touche Accueil, et laisse passer toutes les autres sans les garder ; il reçoit aussi l'ouverture de l'accueil d'origine. Il ne reçoit jamais le contenu de l'écran ni ce que vous tapez. Rien n'est enregistré ni envoyé hors de la box. Vous pouvez le désactiver à tout moment dans les réglages d'accessibilité d'Android.
@@ -25,6 +27,8 @@ InfoBoxTV Launcher is a home screen for Android TV and Google TV. It needs no ac
 **What stays on the box.** Your settings, favourites, shortcuts, pictures and kids mode (with its codes) are stored only on the box. The list of your apps is read on the box to show them; it is never sent.
 
 **Weather (off by default).** When you turn it on, the box sends InfoBoxTV's weather relay (hosted on Cloudflare) the city name you type, or the coordinates of the city you chose. With "Détecter ma ville", the relay uses the box's IP address to find the city. The relay forwards the request to WeatherAPI.com and keeps no log or database; the IP address is kept only about one minute to limit the number of calls. Turning weather off removes the city and the last report from the box.
+
+**InfoBoxTV video (on by default).** With the NEON GALAXY theme, the home asks YouTube, about once an hour while it is in use, for the newest public video of the InfoBoxTV channel and its picture (youtube.com and i.ytimg.com). No account, identifier or information about you is added to this request; as with any website, YouTube (Google) sees the box's IP address. The video plays only if you press "Regarder", in the YouTube app. To stop these requests, turn off "Vidéos InfoBoxTV sur l'accueil" in InfoBoxTV's settings.
 
 **Network test (TV Health).** Only when you press "Tester", the box contacts google.com, connectivitycheck.gstatic.com, cloudflare.com and one.one.one.one, with no identifier.
 
